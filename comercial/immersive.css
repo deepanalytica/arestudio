@@ -13,7 +13,7 @@
 .art-editorial img{display:block;max-width:100%}
 .art-intro{min-height:calc(100svh - 76px);display:grid;align-items:center;background:var(--art-ink);color:white;padding:70px 0 75px}
 .art-intro-picture{position:absolute;inset:0 0 0 43%;z-index:-3;overflow:hidden}
-.art-intro-picture img{width:100%;height:100%;object-fit:cover;object-position:57% center;filter:saturate(1.2);transform:scale(1.08)}
+.art-intro-picture img{width:100%;height:100%;object-fit:cover;object-position:54% center;filter:saturate(1.1) contrast(1.03);transform:scale(1.08)}
 .art-intro-picture:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--art-ink) 1%,rgba(16,23,41,.45) 33%,rgba(16,23,41,.04) 78%),linear-gradient(0deg,rgba(16,23,41,.68),transparent 28%)}
 .art-intro-grid{position:relative;z-index:3;width:min(100% - 9vw,1520px);margin:auto}
 .art-intro-title{font:900 clamp(75px,8.7vw,178px)/.875 'Archivo',sans-serif;letter-spacing:-.092em;margin:38px 0 32px;text-transform:uppercase;max-width:1300px}
@@ -31,8 +31,6 @@
 .art-intro-trail{position:absolute;z-index:3;left:4.5vw;bottom:24px;right:4.5vw;display:flex;justify-content:space-between;gap:24px;border-top:1px solid #fff4;padding-top:17px;color:#fff;font:600 10px/1.4 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
 .art-intro-trail a{color:inherit;text-decoration:none}
 .art-intro-ghost{position:absolute;right:-50px;bottom:-.16em;color:rgba(255,255,255,.055);font:900 min(34vw,520px)/.7 'Archivo',sans-serif;letter-spacing:-.12em;pointer-events:none;user-select:none}
-.art-channel-preview{position:absolute;z-index:1;right:4vw;bottom:92px;display:flex;align-items:center;gap:7px;max-width:38vw;padding:13px 16px;background:rgba(16,23,41,.78);backdrop-filter:blur(8px);border:1px solid #ffffff40;font:600 11px/1.3 'IBM Plex Mono',monospace;letter-spacing:.04em}
-.art-channel-preview .art-preview-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--art-acid)}
 .art-nav-fix .brand-emblem img,.site-footer .brand-emblem img{width:48px;height:41px;object-fit:contain}
 .art-nav-fix .brand-emblem{display:inline-flex;align-items:center;justify-content:center}
 .art-intro+.art-decision-stage{border-top:7px solid var(--art-blue)}
@@ -116,7 +114,6 @@
 .art-fall-logo:nth-child(3){left:70%;top:62%;--spin:12deg;background:linear-gradient(145deg,#fddb6d,#e1306c 50%,#5b2dbd)}
 .art-fall-logo:nth-child(4){left:22%;top:76%;--spin:-16deg;background:#0866ff}
 .art-fall-logo:nth-child(5){left:87%;top:39%;--spin:16deg;background:#20c66b}
-.art-channel-caption{position:absolute;right:4%;bottom:22px;z-index:3;color:#e9f1ff;font:500 11px/1.4 'IBM Plex Mono',monospace}
 .art-fortia-stage{background:#efeaf9;min-height:106svh;padding:clamp(70px,8vw,115px) 0 70px;display:flex;flex-direction:column;justify-content:center;color:var(--art-ink)}
 .art-fortia-heading{width:min(92%,1500px);margin:0 auto 35px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.6fr);gap:35px;align-items:end}
 .art-fortia-heading h2{font:900 clamp(58px,7vw,128px)/.9 'Archivo',sans-serif;letter-spacing:-.08em;margin:14px 0 0;text-transform:uppercase}
@@ -162,7 +159,7 @@ html.art-motion-ready .art-reveal.art-revealed{opacity:1;transform:translateY(0)
  .art-intro-mark{right:5%;top:24px;padding:7px}
  .art-intro-mark img{width:52px}
  .art-intro-trail{bottom:14px;left:5%;right:5%;font-size:8px}
- .art-channel-preview,.art-intro-ghost{display:none}
+ .art-intro-ghost{display:none}
  .art-decision-stage{min-height:unset}
  .art-decision-grid{grid-template-columns:1fr;gap:20px}
  .art-decision-copy h2{font-size:clamp(60px,10vw,94px)}
@@ -202,7 +199,7 @@ html.art-motion-ready .art-reveal.art-revealed{opacity:1;transform:translateY(0)
  .art-action-solid{width:100%;padding:14px 18px;min-height:53px}
  .art-intro .art-small-action{font-size:13px}
  .art-intro-picture{inset:43% -6% 0 0}
- .art-intro-picture img{object-position:58% 45%;filter:saturate(1.18)}
+ .art-intro-picture img{object-position:60% 47%;filter:saturate(1.1) contrast(1.04)}
  .art-intro-trail{font-size:8px;gap:10px}
  .art-intro-mark{top:15px}
  .art-intro-mark img{width:37px}
@@ -261,7 +258,6 @@ html.art-motion-ready .art-reveal.art-revealed{opacity:1;transform:translateY(0)
  .art-fall-logo:nth-child(3){left:70%;top:76%}
  .art-fall-logo:nth-child(4){left:2%;top:78%}
  .art-fall-logo:nth-child(5){left:74%;top:46%}
- .art-channel-caption{font-size:9px;bottom:14px;right:4%}
  .art-fortia-stage{min-height:92svh;padding:65px 0 55px}
  .art-fortia-heading h2{font-size:clamp(55px,12vw,83px)}
  .art-fortia-heading p{font-size:14px}
