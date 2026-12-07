@@ -9,7 +9,7 @@ Hacer que la propia página demuestre dirección de arte y producción de imáge
 La composición rompe simetría mediante solapes controlados, pantallas en perspectiva, folios que atraviesan los bordes y planos fotográficos de distinto tamaño. El texto sobre cada muestra explica una decisión de negocio, no enumera tecnología.
 
 ## Origen de las imágenes y logotipos
-- `comercial/art/brands/*.webp`: 12 piezas originales preservadas desde `deepanalytica/archivo-tienda/assets/brands/`, proyecto ARCHIVO. Son **creaciones visuales originales para ARCHIVO**, no resultados medidos de campañas de clientes.
+- `comercial/art/brands/*.webp`: 11 piezas originales preservadas desde `deepanalytica/archivo-tienda/assets/brands/`, proyecto ARCHIVO. Son **creaciones visuales originales para ARCHIVO**, no resultados medidos de campañas de clientes.
 - `comercial/art/products/*.webp`: tres fotografías/mockups comerciales del mismo repositorio ARCHIVO (colección de materiales para futuros capítulos).
 - `comercial/art/logos/*.svg`: **12 wordmarks vectoriales originales** en `deepanalytica/archivo-tienda/assets/identities/`. SVG conservado, sin redibujarlo. En la web se etiquetan como identidades del universo ARCHIVO, no doce clientes reales.
 - `comercial/art/channels/*.svg`: iconos públicos vectoriales de **Simple Icons** (`simple-icons/simple-icons`), para Google Maps, Google Gemini, Instagram, Facebook y WhatsApp. Se muestran solo para ilustrar canales/herramientas; **no existe patrocinio, representación ni alianza con esas marcas**.
@@ -17,7 +17,7 @@ La composición rompe simetría mediante solapes controlados, pantallas en persp
 - `../assets/proof/*.jpg`: **capturas de sitios publicados** tomadas en CI por `scripts/capture-public-evidence.mjs` antes del QA; no se inventan dashboards, ventas, CTR, clientes ni testimonios.
 
 ## Escenas
-1. **Portada tipográfica a pantalla completa** con BRAVA y AR/.
+1. **Portada tipográfica a pantalla completa** con ÓRBITA y AR/.
 2. **Decisión comercial**: cuatro situaciones originales que conducen a kits/contacto sin jerga.
 3. **ARCHIVO**: navegador escritorio + móvil en perspectiva a casi pantalla completa, con enlace verificable.
 4. **Tipografía-argumento** en lima ácido, no un bloque genérico de beneficios.

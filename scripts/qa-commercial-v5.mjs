@@ -43,6 +43,10 @@ try{
   check((await page.locator('.art-fall-logo img').count())===5,`${label}: platform logos must be five real SVG assets`);
   check((await page.locator('.art-full-bleed-rail img').count())===5,`${label}: visual rail missing original campaigns`);
   check((await page.locator('.art-intro-mark img').getAttribute('src'))==='../brand/assets/mark.svg',`${label}: AR official mark missing`);
+  check((await page.locator('.art-intro-picture img').getAttribute('src'))==='art/brands/orbita-campaign.webp',`${label}: portada no usa la nueva campaña ÓRBITA`);
+  check(!(await page.locator('body').innerText()).includes('no alianzas comerciales'),`${label}: claim innecesario persiste en la escena de plataformas`);
+  check(!(await page.locator('body').innerText()).includes('CREACIÓN VISUAL / PROYECTO ORIGINAL'),`${label}: texto sobrante sobre la foto del hero`);
+  check((await page.locator('.art-channel-caption,.art-channel-preview').count())===0,`${label}: leyendas innecesarias persistentes`);
 
   await page.locator('[data-situation="ventas"]').click();
   check((await page.locator('#quick-result').innerText()).includes('tráfico'),`${label}: choice did not explain priorities`);
@@ -108,6 +112,8 @@ try{
  for(const route of ['descargas/kit-arranque-negocio.pdf','descargas/checklist-conversion-tienda.pdf','descargas/calendario-30-dias.csv','descargas/plantilla-oferta-servicios.txt']){
   const resp=await fetch(base+route);check(resp.status===200,`download missing: ${route}`);const body=await resp.arrayBuffer();check(body.byteLength>700,`download empty: ${route}`);
  }
+ const oldHero=await fetch(base+'art/brands/brava-campaign.webp');
+ check(oldHero.status===404,'La fotografía retirada sigue incluida en los archivos públicos');
  for(const route of ['sitemap.xml','robots.txt','llms.txt']){const res=await fetch(origin+route);check(res.status===200,`SEO file missing: ${route}`)}
 }finally{await browser.close();await new Promise(r=>server.close(r));}
 if(problems.length){console.error('QA V5 FAIL\n'+problems.map(x=>'- '+x).join('\n'));process.exitCode=1;}
